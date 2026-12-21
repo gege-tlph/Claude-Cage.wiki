@@ -16,7 +16,11 @@
 
 ![Claude Desktop](https://raw.githubusercontent.com/gege-tlph/Claude-Cage/main/assets/readme/claude-desktop-zh.png)
 
-*0.2.2 的截图，出口在东京，环境语言自动设为日语，所以 Desktop 显示日文。*
+*0.3.4 测试版，出口在马尼拉、环境语言是 en-PH，所以 Desktop 显示英文。*
+
+没启动时侧栏的 Desktop 页是这样，写着有无新版本，点“打开”启动、“管理”进入修复和数据管理：
+
+![Claude Desktop 启动页](https://raw.githubusercontent.com/gege-tlph/Claude-Cage/main/assets/wiki/desktop-launch-zh.png)
 
 侧栏的“Claude Desktop”第一次点“下载并安装”，从 Anthropic 官方源装进环境。装好后：
 
@@ -29,6 +33,9 @@
 Windows 上，浏览器、Claude Desktop 和插件桌面应用的画面直接显示在 Cage lite 窗口里。
 
 - “设置 › 通用 › GPU 加速”默认打开，重启环境后生效。用到时底栏显示白色闪电，点开能看到显卡、渲染方式和刷新率。没有可用硬件显卡时这项置灰。
+
+![底栏的 GPU 加速弹窗](https://raw.githubusercontent.com/gege-tlph/Claude-Cage/main/assets/wiki/gpu-popup-zh.png)
+
 - 画面帧率跟着屏幕刷新率走，一段时间没有操作会降帧省电。
 - “设置 › 通用”里的“优先流畅”在 GPU 加速开着时关闭且不可改；关掉 GPU 加速后才能更改。
 - 文字大小用 `Ctrl` + `+`、`-`、`0` 缩放，不用重启。
